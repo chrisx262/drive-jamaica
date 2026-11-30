@@ -1,0 +1,123 @@
+{
+  "comment": "Recognition layer 2: community/district entry signs. Coordinates are real lat/lon, projected via road.project() at load. radius = trigger distance in compressed-world units. needs_owner_review:true flags entries where the owner's lived knowledge should override map-sourced coordinates.",
+  "communities": [
+    {
+      "id": "cmt-harbour-view",
+      "name": "Harbour View",
+      "lat": 17.9423,
+      "lon": -76.7132,
+      "radius": 180,
+      "note": "Junction at the east end of the Palisadoes where Windward Road begins"
+    },
+    {
+      "id": "cmt-rockfort",
+      "name": "Rockfort",
+      "lat": 17.9574,
+      "lon": -76.7295,
+      "radius": 160,
+      "note": "Industrial and residential community along Windward Road",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-kingston",
+      "name": "Kingston",
+      "lat": 17.9971,
+      "lon": -76.7936,
+      "radius": 350,
+      "note": "Capital city — entering from the east via Windward Road"
+    },
+    {
+      "id": "cmt-cross-roads",
+      "name": "Cross Roads",
+      "lat": 17.9933,
+      "lon": -76.7892,
+      "radius": 160,
+      "note": "Major junction in Kingston",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-new-kingston",
+      "name": "New Kingston",
+      "lat": 18.0036,
+      "lon": -76.7849,
+      "radius": 200,
+      "note": "Kingston's commercial and business district"
+    },
+    {
+      "id": "cmt-half-way-tree",
+      "name": "Half Way Tree",
+      "lat": 18.0122,
+      "lon": -76.7976,
+      "radius": 220,
+      "note": "Major transport hub and commercial centre of Kingston"
+    },
+    {
+      "id": "cmt-spanish-town",
+      "name": "Spanish Town",
+      "lat": 17.9941,
+      "lon": -76.9552,
+      "radius": 280,
+      "note": "Historic former capital of Jamaica, capital of St Catherine parish",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-bog-walk",
+      "name": "Bog Walk",
+      "lat": 18.0714,
+      "lon": -76.9951,
+      "radius": 160,
+      "note": "Community in the Rio Cobre gorge, home of Flat Bridge"
+    },
+    {
+      "id": "cmt-ewarton",
+      "name": "Ewarton",
+      "lat": 18.1584,
+      "lon": -77.0014,
+      "radius": 160,
+      "note": "Small community between Bog Walk and Linstead",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-linstead",
+      "name": "Linstead",
+      "lat": 18.1385,
+      "lon": -77.0276,
+      "radius": 220,
+      "note": "Market town in St Catherine, famous for the Linstead Market folk song"
+    },
+    {
+      "id": "cmt-moneague",
+      "name": "Moneague",
+      "lat": 18.2672,
+      "lon": -77.1024,
+      "radius": 160,
+      "note": "Small junction town in St Ann",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-faiths-pen",
+      "name": "Faith's Pen",
+      "lat": 18.3134,
+      "lon": -77.0784,
+      "radius": 180,
+      "note": "Famous roadside cookshop strip — jerk chicken, roast yam and festival",
+      "needs_owner_review": true
+    },
+    {
+      "id": "cmt-fern-gully",
+      "name": "Fern Gully",
+      "lat": 18.3451,
+      "lon": -77.0975,
+      "radius": 160,
+      "note": "Lush tree-canopied gorge road through St Ann"
+    },
+    {
+      "id": "cmt-ocho-rios",
+      "name": "Ocho Rios",
+      "lat": 18.4071,
+      "lon": -77.1024,
+      "radius": 280,
+      "note": "St Ann resort town — journey's end"
+    }
+  ]
+}

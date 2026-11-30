@@ -1,24 +1,44 @@
 import * as THREE from 'three';
 import landmarksData from '../data/landmarks.json';
+import communitiesData from '../data/communities.json';
 import type { Road } from './road';
 import { narrate } from './narrator';
 
-
-// Recognition system: layer 1 road callouts + layer 3 landmark popups.
-// Community signs (layer 2) extend this module later.
+// Recognition system: all three layers.
+// Layer 1: road name callouts (segment-based).
+// Layer 2: community/district entry signs (communities.json).
+// Layer 3: landmark popups with one-line facts (landmarks.json).
 export class Recognition {
   private currentRoad: string | undefined;
   private calloutEl: HTMLElement;
+  private signEl: HTMLElement;
   private popupEl: HTMLElement;
   private hideTimer: ReturnType<typeof setTimeout> | undefined;
+  private signTimer: ReturnType<typeof setTimeout> | undefined;
   private popupTimer: ReturnType<typeof setTimeout> | undefined;
   private landmarks: { name: string; fact: string; pos: THREE.Vector3; radius: number; shown: boolean }[] = [];
+  private communities: { name: string; pos: THREE.Vector3; radius: number; shown: boolean }[] = [];
 
   constructor(private road: Road) {
     this.calloutEl = document.getElementById('callout')!;
+
+    // Layer 2: community sign — green road-sign style, below the road callout.
+    this.signEl = document.createElement('div');
+    Object.assign(this.signEl.style, {
+      position: 'fixed', top: '52px', left: '50%', transform: 'translateX(-50%)',
+      padding: '5px 18px', borderRadius: '4px', background: '#005a2c',
+      color: '#ffffff', border: '2px solid #ffffff',
+      fontFamily: 'system-ui, sans-serif', fontWeight: '800', fontSize: '16px',
+      letterSpacing: '0.08em', textTransform: 'uppercase',
+      opacity: '0', transition: 'opacity 0.3s', userSelect: 'none',
+      whiteSpace: 'nowrap',
+    } satisfies Partial<CSSStyleDeclaration>);
+    document.body.appendChild(this.signEl);
+
+    // Layer 3: landmark popup — dark pill, below the community sign.
     this.popupEl = document.createElement('div');
     Object.assign(this.popupEl.style, {
-      position: 'fixed', top: '64px', left: '50%', transform: 'translateX(-50%)',
+      position: 'fixed', top: '90px', left: '50%', transform: 'translateX(-50%)',
       padding: '6px 16px', borderRadius: '6px', background: 'rgba(0,0,0,0.7)',
       color: '#fff', fontFamily: 'system-ui, sans-serif', fontWeight: '600',
       fontSize: '15px', opacity: '0', transition: 'opacity 0.3s', userSelect: 'none',
@@ -29,9 +49,13 @@ export class Recognition {
     for (const l of landmarksData.landmarks) {
       this.landmarks.push({ name: l.name, fact: l.fact, pos: road.project(l.lat, l.lon), radius: l.radius, shown: false });
     }
+    for (const c of communitiesData.communities) {
+      this.communities.push({ name: c.name, pos: road.project(c.lat, c.lon), radius: c.radius, shown: false });
+    }
   }
 
   update(carPos: THREE.Vector3): void {
+    // Layer 1: road name callout.
     const seg = this.road.segmentAt(this.road.nearestPointIndex(carPos));
     if (seg && seg.name !== this.currentRoad) {
       this.currentRoad = seg.name;
@@ -42,6 +66,18 @@ export class Recognition {
       narrate('road.enter', { road: seg.name });
     }
 
+    // Layer 2: community entry signs.
+    for (const c of this.communities) {
+      if (c.shown || c.pos.distanceTo(carPos) > c.radius) continue;
+      c.shown = true;
+      this.signEl.textContent = `▶ ${c.name}`;
+      this.signEl.style.opacity = '1';
+      clearTimeout(this.signTimer);
+      this.signTimer = setTimeout(() => { this.signEl.style.opacity = '0'; }, 4500);
+      narrate('community.enter', { community: c.name });
+    }
+
+    // Layer 3: landmark popups.
     for (const l of this.landmarks) {
       if (l.shown || l.pos.distanceTo(carPos) > l.radius) continue;
       l.shown = true;
