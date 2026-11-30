@@ -16,6 +16,21 @@
     ],
     "tyre.fixed": [
       "Tyre patch up — gwaan!"
+    ],
+    "community.enter": [
+      "Yuh reach {community}!",
+      "{community} already, nice!",
+      "Welcome to {community}, brethren!"
+    ],
+    "dog.chase": [
+      "Dog deh pon yuh! Drive drive drive!",
+      "Move yuh dutty dog! Di car nuh fi yuh!",
+      "Wah dis dog want wid mi bumper?!"
+    ],
+    "goat.hit": [
+      "Lawd have mercy — yuh lick down di goat dem!",
+      "Yuh mad?! Dat man goat cost real money!",
+      "Di goat dem ah bawl now, see it deh!"
     ]
   }
 }
