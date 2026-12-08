@@ -7,6 +7,11 @@
     "road.enter": [
       "Yuh deh pon {road} now!"
     ],
+    "community.enter": [
+      "Big up {community}!",
+      "Welcome to {community}, massive!",
+      "Yes! {community} in di building!"
+    ],
     "landmark.enter": [
       "See {landmark} deh!"
     ],
@@ -16,6 +21,16 @@
     ],
     "tyre.fixed": [
       "Tyre patch up — gwaan!"
+    ],
+    "dog.chase": [
+      "Dawg a chase yuh! Step pon it!",
+      "Woooy! Di dawg dem nuh like yuh!",
+      "Run from dem dawg, nah man!"
+    ],
+    "goat.hit": [
+      "Yow! Yuh lick down di goat!",
+      "Rasta! Dat was somebody goat, yuh know!",
+      "Bwoy, dem goat just come outta nowhere!"
     ]
   }
 }

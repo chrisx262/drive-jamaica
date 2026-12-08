@@ -1,0 +1,111 @@
+{
+  "comment": "Communities/districts along the full Airport→Kingston→Bog Walk→Fern Gully→Ochi route. Each triggers a recognition layer-2 community sign when the player enters. lat/lon marks the community entrance on the route. entries with needs_owner_review:true need correction from the owner's lived knowledge — positions are map-research best guesses.",
+  "communities": [
+    {
+      "name": "Palisadoes",
+      "lat": 17.9410,
+      "lon": -76.7500,
+      "radius": 350,
+      "note": "The narrow strip — sea on both sides; Gun Boat Beach to the left, open sea to the right"
+    },
+    {
+      "name": "Harbour View",
+      "lat": 17.9617,
+      "lon": -76.7443,
+      "radius": 280,
+      "note": "Where the Palisadoes meets the mainland — the roundabout into Kingston"
+    },
+    {
+      "name": "Rockfort",
+      "lat": 17.9710,
+      "lon": -76.7370,
+      "radius": 250,
+      "needs_owner_review": true
+    },
+    {
+      "name": "Vineyard Town",
+      "lat": 17.9850,
+      "lon": -76.7540,
+      "radius": 250,
+      "needs_owner_review": true
+    },
+    {
+      "name": "Rollington Town",
+      "lat": 17.9910,
+      "lon": -76.7630,
+      "radius": 250,
+      "needs_owner_review": true
+    },
+    {
+      "name": "Kingston",
+      "lat": 17.9971,
+      "lon": -76.7873,
+      "radius": 400,
+      "note": "Capital city — traffic, music, and history"
+    },
+    {
+      "name": "Half Way Tree",
+      "lat": 18.0121,
+      "lon": -76.7937,
+      "radius": 280,
+      "note": "The clock tower — Half Way Tree is the heartbeat of Kingston"
+    },
+    {
+      "name": "Spanish Town",
+      "lat": 17.9900,
+      "lon": -76.9568,
+      "radius": 350,
+      "note": "Former capital of Jamaica — Spanish colonial heritage"
+    },
+    {
+      "name": "Bog Walk",
+      "lat": 18.0745,
+      "lon": -76.8977,
+      "radius": 300,
+      "note": "Gateway to the gorge — the Rio Cobre roars below"
+    },
+    {
+      "name": "Linstead",
+      "lat": 18.1382,
+      "lon": -76.9975,
+      "radius": 300,
+      "note": "Market town — 'Carry mi ackee go a Linstead market, not a quattie wut sell'"
+    },
+    {
+      "name": "Angels",
+      "lat": 18.2000,
+      "lon": -77.0520,
+      "radius": 250,
+      "needs_owner_review": true,
+      "note": "Community on the Linstead–Moneague climb"
+    },
+    {
+      "name": "Moneague",
+      "lat": 18.2654,
+      "lon": -77.1091,
+      "radius": 300,
+      "note": "Upland crossroads — cool breeze, junction of north and south"
+    },
+    {
+      "name": "Faith's Pen",
+      "lat": 18.3240,
+      "lon": -77.1380,
+      "radius": 280,
+      "note": "Famous roadside cookshops at the summit — jerk chicken and roast yam"
+    },
+    {
+      "name": "Fern Gully",
+      "lat": 18.3878,
+      "lon": -77.0920,
+      "radius": 350,
+      "note": "Three kilometres of lush fern canopy — a natural wonder of Jamaica"
+    },
+    {
+      "name": "Ocho Rios",
+      "lat": 18.4087,
+      "lon": -77.0956,
+      "radius": 400,
+      "note": "The ting — Dunn's River Falls and the sea await!"
+    }
+  ]
+}
