@@ -1,0 +1,148 @@
+{
+  "comment": "Recognition layer 2: community/district signs. Coordinates are real OSM lat/lon, projected into world space at load. radius = trigger distance in compressed-world meters. Entries marked needs_owner_review are from map research and should be verified against owner's lived knowledge.",
+  "communities": [
+    {
+      "id": "com-harbour-view",
+      "name": "Harbour View",
+      "lat": 17.9847,
+      "lon": -76.7432,
+      "radius": 180,
+      "note": "Roundabout at the end of the Palisadoes strip — gateway to Kingston"
+    },
+    {
+      "id": "com-rockfort",
+      "name": "Rockfort",
+      "lat": 17.9900,
+      "lon": -76.7560,
+      "radius": 160,
+      "note": "Industrial area just inside Kingston along Windward Road",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-bournemouth",
+      "name": "Bournemouth",
+      "lat": 17.9975,
+      "lon": -76.7640,
+      "radius": 160,
+      "note": "Community along lower Windward Road",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-vineyard-town",
+      "name": "Vineyard Town",
+      "lat": 18.0030,
+      "lon": -76.7730,
+      "radius": 160,
+      "note": "Community along Windward Road approaching central Kingston",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-kingston-central",
+      "name": "Kingston",
+      "lat": 18.0050,
+      "lon": -76.7840,
+      "radius": 350,
+      "note": "Central Kingston — the city itself"
+    },
+    {
+      "id": "com-cross-roads",
+      "name": "Cross Roads",
+      "lat": 18.0073,
+      "lon": -76.7912,
+      "radius": 180,
+      "note": "Major junction in Kingston",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-new-kingston",
+      "name": "New Kingston",
+      "lat": 18.0115,
+      "lon": -76.7975,
+      "radius": 200,
+      "note": "Kingston's modern business district"
+    },
+    {
+      "id": "com-half-way-tree",
+      "name": "Half Way Tree",
+      "lat": 18.0109,
+      "lon": -76.7960,
+      "radius": 220,
+      "note": "Major junction — the commercial heart of uptown Kingston"
+    },
+    {
+      "id": "com-spanish-town",
+      "name": "Spanish Town",
+      "lat": 17.9915,
+      "lon": -76.9545,
+      "radius": 280,
+      "note": "Former capital of Jamaica on the route west",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-bog-walk",
+      "name": "Bog Walk",
+      "lat": 18.0620,
+      "lon": -76.9847,
+      "radius": 200,
+      "note": "Village at the entrance to the Bog Walk Gorge"
+    },
+    {
+      "id": "com-linstead",
+      "name": "Linstead",
+      "lat": 18.1397,
+      "lon": -77.0366,
+      "radius": 240,
+      "note": "Market town — famous for 'Linstead Market' folk song"
+    },
+    {
+      "id": "com-ewarton",
+      "name": "Ewarton",
+      "lat": 18.1700,
+      "lon": -77.0700,
+      "radius": 160,
+      "note": "Small town north of Linstead",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-moneague",
+      "name": "Moneague",
+      "lat": 18.2347,
+      "lon": -77.0951,
+      "radius": 200,
+      "note": "Hill-country town at the crossroads to Brown's Town and Ocho Rios"
+    },
+    {
+      "id": "com-faiths-pen",
+      "name": "Faith's Pen",
+      "lat": 18.2450,
+      "lon": -77.0958,
+      "radius": 200,
+      "note": "Famous roadside cookshop stop on the ridge — jerk chicken and roast yam"
+    },
+    {
+      "id": "com-alexandria",
+      "name": "Alexandria",
+      "lat": 18.3100,
+      "lon": -77.0730,
+      "radius": 160,
+      "note": "Community on the descent toward Fern Gully",
+      "needs_owner_review": true
+    },
+    {
+      "id": "com-fern-gully",
+      "name": "Fern Gully",
+      "lat": 18.3700,
+      "lon": -77.0960,
+      "radius": 240,
+      "note": "Three-kilometre natural tunnel of fern and bamboo canopy"
+    },
+    {
+      "id": "com-ocho-rios",
+      "name": "Ocho Rios",
+      "lat": 18.4075,
+      "lon": -77.1057,
+      "radius": 350,
+      "note": "Journey's end — the tourist capital of Jamaica's north coast"
+    }
+  ]
+}
